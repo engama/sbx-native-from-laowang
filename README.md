@@ -1,5 +1,7 @@
 # Sbx Native
-
+安装介绍网站：https://www.youtube.com/watch?v=zcUxNaATSjM&list=LL
+自动续期仓库：https://github.com/eooce/Auto-Renew-Bothosting
+对应的2个容器网址：第一款: https://bot-hosting.net     第二款: https://cloud.m-ws.cc
 本仓库提供不同运行环境的 sing-box native 启动器，用于部署 VMess Ws + Argo、VLESS Reality、Hysteria2、TUIC、AnyTLS、SOCKS5 等代理，只有主进程，没有子进程。
 
 请选择对应环境查看说明：
